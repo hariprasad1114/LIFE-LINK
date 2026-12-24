@@ -1,0 +1,6 @@
+{
+  "name": "LIFE-LINK",
+  "description": "Smart Accident Detection & Emergency Alert System — interactive demonstration prototype showing simulated accelerometer, gyroscope, GPS monitoring, 15-second verification countdown, and family alert flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

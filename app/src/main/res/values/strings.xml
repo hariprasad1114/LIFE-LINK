@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LIFE-LINK</string>
+    <string name="tagline">Because Every Second Matters.</string>
+    <string name="core_message">An accident can happen in seconds. Your family shouldn\'t have to wait hours to know.</string>
+    <string name="demo_mode_badge">DEMO MODE</string>
+    <string name="demo_sensor_banner">DEMO SENSOR DATA – SIMULATED</string>
+    <string name="demo_disclaimer">Demonstration prototype only. Simulated sensor readings, GPS locations, SMS alerts, and calls are used — no real emergency services are contacted.</string>
+    <string name="protected_status">YOU ARE PROTECTED</string>
+    <string name="paused_status">PROTECTION PAUSED</string>
+    <string name="accident_detected_status">POSSIBLE ACCIDENT DETECTED</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_sensors">Sensors</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_history">History</string>
+    <string name="family_banner">FAMILY MEMBER VIEW – SIMULATED ALERT</string>
+</resources>
